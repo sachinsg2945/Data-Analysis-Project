@@ -31,7 +31,7 @@ The analysis required orchestrating multiple data technologies to clean, process
 
 ## 4. Key Sheet Breakdown & Analysis Metrics
 
-| Visualization Title | Chart Type | Key Metrics Evaluzed | Core Business Analytical Value |
+| Visualization Title | Chart Type | Key Metrics Evaluated | Core Business Analytical Value |
 | :--- | :--- | :--- | :--- |
 | **Average Steps Per ID** | Horizontal Bar Chart | `Average Steps` by `Id` | Maps user performance benchmarks against the standard medical recommendation of 10,000 steps per day. |
 | **Average Calories Per ID** | Horizontal Bar Chart | `Average Calories` by `Id` | Establishes base energy metabolic rates to isolate differences in daily active energy burn profiles. |
